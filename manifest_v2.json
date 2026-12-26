@@ -3,15 +3,16 @@
     "id": "com.tzh.starjournal",
     "restype": "quick_app",
     "name": "星绪",
-    "description": "星绪是面向小米手环 10 Pro 的离线心情日记，在星空中回看每天的心情。记录保存在本机。",
+    "description": "在小米手环 10 Pro 上，每天用一颗星记下心情。选好心情和强度，保存后，星星就会落在当月的夜空里。连续记录的日子会连成线，星星的大小代表心情强度。\n\n从星空上滑记录今天，再上滑进入回忆。你可以在日历里翻看某一天，按心情筛选本月记录，或把特别的日子收藏起来。轻点年月，还能在年度银河里回顾这一年。\n\n全程离线，记录只保存在手环上。卸载或清除数据会丢失记录。使用调试版的用户请先留存重要记录，正式版签名不同，可能无法直接覆盖安装。",
     "preview": [
-      "media/days051.png",
-      "media/review051.png",
-      "media/sky051.png",
-      "media/year051.png"
+      "media/01-sky.png",
+      "media/02-today.png",
+      "media/03-stats.png",
+      "media/04-calendar.png",
+      "media/05-year.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/StarJournal-0.5.1-cover.webp",
+    "cover": "media/cover.webp",
     "author": [
       {
         "name": "VinsonFather",
@@ -28,13 +29,13 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "0.5.1",
-      "file_name": "downloads/com.tzh.starjournal.debug.0.5.1.rpk",
-      "versionCode": 9,
+      "version": "0.7.3",
+      "file_name": "downloads/com.tzh.starjournal.release.0.7.3.rpk",
+      "versionCode": 17,
       "updatelogs": [
         {
-          "version": "0.5.1",
-          "content": "星空、日历、回忆和年度银河的切换箭头移到标题下方，避免把左上角误当成返回键。\n点年月打开年度银河，选月后回到原来的视图。直接返回会保留原月份和心情筛选。\n此包使用开发调试签名，已通过自动化测试和 Vela 模拟器验证，尚未完成真机兼容性测试。"
+          "version": "0.7.3",
+          "content": "打开即见本月星空，上滑依次进入今日心情和回忆。\n新增月度统计、按心情筛选日期和按年查看特别日收藏。\n优化密集星空的显示和多级页面的返回手势。\n使用独立发布证书签名。调试版用户请先留存重要记录，卸载会清除本地数据。"
         }
       ]
     }
